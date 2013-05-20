@@ -1,5 +1,5 @@
-* [Download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))
-* [Old ChangeLog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
+[download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
+[old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
 ### leanKernel v6.0
 <li> <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d9973ea05c48df87d0e18fdec61121930d5cde9d">view commit &bull;</a> Linux 3.4.46</li>
