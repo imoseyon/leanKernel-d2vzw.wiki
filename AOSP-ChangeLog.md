@@ -1,6 +1,13 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.1**  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6cbe92c7c20204a1f8676fb6a05432a133d58ef2">view commit &bull;</a> Linux 3.4.47  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/117ab23e0f97ef4b51589345d681c15b2a675380">view commit &bull;</a> Revert recent msm_serial_hs commits from CodeAurora to fix BT  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/bba0b05763626c82007ea15a030f8996170eae6b">view commit &bull;</a> Merge tag 'AU_LINUX_ANDROID_JB_2.5.04.02.02.040.326' into lk-cm-merged  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7004fc6b51e8eb9266573989a4fdb269c18e9cdc">view commit &bull;</a> workqueue: cherry-picked a bunch of workqueue commits from CA  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/156089e20e9d57f105bad7f4fccfd1c55957f5f0">view commit &bull;</a> msm: cpufreq: Configure WQ for higer priority  
+
 **leanKernel v6.0**  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d9973ea05c48df87d0e18fdec61121930d5cde9d">view commit &bull;</a> Linux 3.4.46  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/79e1e09336779ddc310db0b6046aaa8a135073a9">view commit &bull;</a> Merge remote-tracking branch 'github/cm-10.1' into lk-cm-merged  
