@@ -1,10 +1,15 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.1.2**  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/576fc081d69121d3c6a21a7c71534a00fbea5872">view commit &bull;</a> leanKernel v6.1.2  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e708de47331985704ce9291a8ffd969bf0505a8f">view commit &bull;</a> Merge tag 'AU_LINUX_ANDROID_JB_2.5.04.02.02.040.330'  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ff1f62704e0470af9d7d9112066d8c2dbf8c066e">view commit &bull;</a> Revert "gpu: ion: enable the kmalloc heap" to fix screen jitters  
+
 **leanKernel v6.1**  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6cbe92c7c20204a1f8676fb6a05432a133d58ef2">view commit &bull;</a> Linux 3.4.47  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/117ab23e0f97ef4b51589345d681c15b2a675380">view commit &bull;</a> Revert recent msm_serial_hs commits from CodeAurora to fix BT  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/bba0b05763626c82007ea15a030f8996170eae6b">view commit &bull;</a> Merge tag 'AU_LINUX_ANDROID_JB_2.5.04.02.02.040.326' into lk-cm-merged  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/bba0b05763626c82007ea15a030f8996170eae6b">view commit &bull;</a> Merge tag 'AU_LINUX_ANDROID_JB_2.5.04.02.02.040.326'
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7004fc6b51e8eb9266573989a4fdb269c18e9cdc">view commit &bull;</a> workqueue: cherry-picked a bunch of workqueue commits from CA  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/156089e20e9d57f105bad7f4fccfd1c55957f5f0">view commit &bull;</a> msm: cpufreq: Configure WQ for higer priority  
 
