@@ -1,7 +1,7 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v6.2 (6/1/13)**  
+**leanKernel v6.2**  (6/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/039ee1cf4eb95b28412c042350e814983e9daafe">view commit &bull;</a> Merge remote-tracking branch 'github/cm-10.1'  
 view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.335  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6955c7191d9d35ee7dfbd42dbeb0bf171c448f1d">view commit &bull;</a> block: Remove "requeuing urgent req" error messages  
