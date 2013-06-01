@@ -1,6 +1,13 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.2**  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/039ee1cf4eb95b28412c042350e814983e9daafe">view commit &bull;</a> Merge remote-tracking branch 'github/cm-10.1'  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.335  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6955c7191d9d35ee7dfbd42dbeb0bf171c448f1d">view commit &bull;</a> block: Remove "requeuing urgent req" error messages  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f27012cb9aba881df34625817b9f8469e50f1b59">view commit &bull;</a> misc: uidstat: avoid create_stat() race and blockage.  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d7b50728fd70c2d5277a80aaf9efd199b24c9c8b">view commit &bull;</a> sched: fix reference to wrong cfs_rq  
+
 **leanKernel v6.1.2**  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/576fc081d69121d3c6a21a7c71534a00fbea5872">view commit &bull;</a> leanKernel v6.1.2  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e708de47331985704ce9291a8ffd969bf0505a8f">view commit &bull;</a> Merge tag 'AU_LINUX_ANDROID_JB_2.5.04.02.02.040.330'  
