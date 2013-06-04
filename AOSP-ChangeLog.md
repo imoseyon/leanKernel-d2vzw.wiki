@@ -1,6 +1,11 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.2.3**  (6/3/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/06a1880d293a5234a58647b587bb0cd10e5db69e">view commit &bull;</a> Revert "Revert the last three IOMMU commits"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ccde6f0265dd888def4e6728dfe17235c3565b26">view commit &bull;</a> msm: kgsl: revert 2D patches to allow recent msm iommu implementation  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a7826524052e787dea4816b68a0c5954dbf515d3">view commit &bull;</a> d2: Enable low-latency audio device  
+
 **leanKernel v6.2**  (6/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/039ee1cf4eb95b28412c042350e814983e9daafe">view commit &bull;</a> Merge remote-tracking branch 'github/cm-10.1'  
 view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.335  
