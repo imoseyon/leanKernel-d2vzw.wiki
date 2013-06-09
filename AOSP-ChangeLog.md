@@ -5,7 +5,7 @@
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fa67b7449a9b6f680d70065fd4fdae2559c76370">view commit &bull;</a> deadline: Allow 0ms deadline latency, increase the read speed  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2a7a456985182a89929a19a7aa405ff5bafd8f9e">view commit &bull;</a> Linux 3.4.48  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e63347bd1666349482cc5fc0feab708409b15ea3">view commit &bull;</a> ashmem: avoid deadlock between read and mmap calls  
-view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.352
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.352  
 view commit &bull; Cherry picked latest cm-10.1 code
 
 **leanKernel v6.2.3**  (6/3/13)  
