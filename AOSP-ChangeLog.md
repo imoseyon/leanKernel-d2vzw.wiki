@@ -1,6 +1,16 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.4**  (6/16/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/af94b2f11a79d517c9f2d373e3860e70ad128403">view commit &bull;</a> i2c: revert core to TW MB1 to fix the pn544_dev_read errors/reboots  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/02dc70b61218d0832194d0b1a3651fd7d5cd19a5">view commit &bull;</a> Linux 3.4.49  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f3e235d8358f6c58becbaf4ccd109ce4c51ffc86">view commit &bull;</a> cpufreq: interactive: avoid underflow on active time calculation  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e03a3dfc6f30169070a1bd2fb40717ed50943e80">view commit &bull;</a> cpufreq: interactive: reduce chance of zero time delta on load eval  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/24c0d92807291408b0c73a86d9b5eb9e0cfacfc5">view commit &bull;</a> cpufreq: interactive: handle errors from cpufreq_frequency_table_target  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/44ff41ef94140587020c6043311e098a2ed9802c">view commit &bull;</a> net: wireless: bcmdhd: Prevent recursive call of cfg80211_sched_scan_stopped()
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.360
+view commit &bull; Cherry picked latest cm-10.1 code
+
 **leanKernel v6.3**  (6/9/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fa67b7449a9b6f680d70065fd4fdae2559c76370">view commit &bull;</a> deadline: Allow 0ms deadline latency, increase the read speed  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2a7a456985182a89929a19a7aa405ff5bafd8f9e">view commit &bull;</a> Linux 3.4.48  
