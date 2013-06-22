@@ -1,6 +1,15 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.5**  (6/22/13) 
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5a6222330a4c9d7b9214ff8e9de0f7e006652d7f">view commit &bull;</a> Linux 3.4.50  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/df22ae2ddca42a527799f372cff5e8b8fccf7858">view commit &bull;</a> cpufreq: interactive: fix race on cpufreq TRANSITION notifier  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/768128501441cfdfd16b400e5c2b3560227c8a3b">view commit &bull;</a> Revert "Revert "ASoC: msm: Support independent left-right channel volume control""  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a9f4a7fe7811ae881b37e13ecb446b1cee88d37f">view commit &bull;</a> Revert "msm: mdp: Revert MDP Port split changes"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/04f22247c7f62500691c7ef65ca6982399701112">view commit &bull;</a> Revert "msm: hotplug: wait for hotplug completion event from secondary core"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/0e6caeb57273936472120f9ce9fd47e5b88583cd">view commit &bull;</a> d2: mdm2: Decrease leakage before QSC power-up  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.375
+
 **leanKernel v6.4**  (6/16/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/af94b2f11a79d517c9f2d373e3860e70ad128403">view commit &bull;</a> i2c: revert core to TW MB1 to fix the pn544_dev_read errors/reboots  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/02dc70b61218d0832194d0b1a3651fd7d5cd19a5">view commit &bull;</a> Linux 3.4.49  
