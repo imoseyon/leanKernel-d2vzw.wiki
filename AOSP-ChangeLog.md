@@ -1,7 +1,7 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v6.5**  (6/22/13) 
+**leanKernel v6.5**  (6/22/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5a6222330a4c9d7b9214ff8e9de0f7e006652d7f">view commit &bull;</a> Linux 3.4.50  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/df22ae2ddca42a527799f372cff5e8b8fccf7858">view commit &bull;</a> cpufreq: interactive: fix race on cpufreq TRANSITION notifier  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/768128501441cfdfd16b400e5c2b3560227c8a3b">view commit &bull;</a> Revert "Revert "ASoC: msm: Support independent left-right channel volume control""  
