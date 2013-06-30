@@ -1,6 +1,29 @@
 [download](http://imoseyon.host4droid.com/s3/vzw/) ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
+**leanKernel v3.0**  (6/30/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2080053ac31073a0260c76b4e8afec0b84478d81">view commit &bull;</a> leanKernel v3.0  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dcf53f660551cb87284b1a46fef0037fbe1cb26e">view commit &bull;</a> Updated to stock MF1 code  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/0308faf4a1cada3bf609edaf25fdead5e221c348">view commit &bull;</a> arm: don't compile in mvp - keep it lean  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d272201ffb0507b8fb12baafa752fb6a97e292b2">view commit &bull;</a> Updated to stock MD3 code  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/35e7ab3c11bebcaa0f7b0795706fac7ba38e760c">view commit &bull;</a> Linux 3.0.83  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ac47060baea2a46ae40cab253aa86e044fca54b5">view commit &bull;</a> Linux 3.0.82  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9452e0db3d74329da727845476e1e3926c23a064">view commit &bull;</a> cpufreq: interactive: resched timer if max freq raised  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/20832984fe1c9646750c08299e4b11bc9c2b5700">view commit &bull;</a> interactive: revert the cpustat fields for 3.0 compatibility  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/136aa81f9ec8c18acdb9868309920bad2be1eeef">view commit &bull;</a> cpufreq: interactive: add io_is_busy interface  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e3e95a61bbd6f06d67e4da2c7e1fc77ab15097ab">view commit &bull;</a> cpufreq: interactive: allow arbitrary speed / delay mappings  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f2e6d5e11111e468871dd5267e95cf13e80d7bb1">view commit &bull;</a> cpufreq: interactive: fix race on cpufreq TRANSITION notifier  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fffc16914e6ea180fd3e21088cf39293fe11b813">view commit &bull;</a> cpufreq: interactive: avoid underflow on active time calculation  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/781849dc39206e3486050c8f48bcf05c9053ea85">view commit &bull;</a> cpufreq: interactive: reduce chance of zero time delta on load eval  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/0cc7ed6bbb339a662997cff7cbcae0606abbdab3">view commit &bull;</a> cpufreq: interactive: handle errors from cpufreq_frequency_table_target  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/741ff0329c598f3cc4ee880fbf7a753c3bc0d009">view commit &bull;</a> ashmem: avoid deadlock between read and mmap calls  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c763c605374f32d26d683c9955625dc9127e9a2c">view commit &bull;</a> ARM: Allow SoCs to enable scatterlist chaining  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9772bd64b83b59b658e70978c2fb6c1af63c976b">view commit &bull;</a> Revert "logo: just for fun"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/db6fec5373117d651a16a800cccd32a96f72f399">view commit &bull;</a> deadline: Allow 0ms deadline latency, increase the read speed  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d928222d020ec22992c562e0730a3985e648e588">view commit &bull;</a> Linux 3.0.81  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/063d508f6190a68197c5303e10f9c42248876312">view commit &bull;</a> ARM: 7495/1: mutex: use generic atomic_dec-based implementation for ARMv6+  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1bf13ca0c739405ba18fca216458df56b9a48978">view commit &bull;</a> ARM: 7467/1: mutex: use generic xchg-based implementation for ARMv6+  
+
 **leanKernel v2.4**  (6/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/efc1802e4fb643c126441a42673d7a0a4f5ceadc">view commit &bull;</a> netfilter: qtaguid: rate limit some of the printks  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8505f76588b3ef5c696df66a5b722ed9d7c7a481">view commit &bull;</a> Linux 3.0.80  
