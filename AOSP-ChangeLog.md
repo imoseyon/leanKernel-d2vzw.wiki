@@ -1,6 +1,20 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.6.2**  (7/2/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c808a436aae88d46fe3c568bbd0d60413c370b7b">view commit &bull;</a> M2: sound: Update usage of clock enable/disable APIs.  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b60a9a217b8bb13b82d09e4e46409a138cb1c69c">view commit &bull;</a> Revert "msm: mdm2: Decrease leakage before QSC power-up"  
+
+**leanKernel v6.6**  (6/30/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/693aac40271fdc2a89a6b87b36e81f00a6d5fe5d">view commit &bull;</a> Linux 3.4.51  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c5203943a1e75b46bfc52c2d2e05fb8edc130a77">view commit &bull;</a> Updated to Samsung MF1 source  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b94a0d02b6760ead99195f6e283996abf1c37880">view commit &bull;</a> Updated to Samsung MD3 source  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/de01b615d9314334b2b93f58204a5ff7328bbaf4">view commit &bull;</a> cpufreq: interactive: resched timer if max freq raised  
+view commit &bull; A bunch of freezer commits from android-3.4  
+view commit &bull; IPv6 fixes from android-3.4  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.384  
+view commit &bull; Cherry picked latest cm-10.1 code
+
 **leanKernel v6.5**  (6/22/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5a6222330a4c9d7b9214ff8e9de0f7e006652d7f">view commit &bull;</a> Linux 3.4.50  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/df22ae2ddca42a527799f372cff5e8b8fccf7858">view commit &bull;</a> cpufreq: interactive: fix race on cpufreq TRANSITION notifier  
