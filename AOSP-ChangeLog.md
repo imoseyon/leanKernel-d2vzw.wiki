@@ -1,6 +1,15 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v6.7**  (7/10/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/70c2a604f4b4e69e8751a26ff230f86c7f5099fc">view commit &bull;</a> ARM: kgdb: ignore breakpoint instructions from user mode  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c7a5be6edc5d65862e46c09b35cdf0fff31ae912">view commit &bull;</a> pn544: eliminate i2c_master_recv log spam  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/911c1d89e4d7b2c635f1ed5131042938b436a237">view commit &bull;</a> Linux v3.4.52  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f5cadb41af318a23193cf709e34894e978f63788">view commit &bull;</a> mpm: appease low power management code by skipping sps monitoring  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c2cedb99c660115e805aaaf99685a4b89012a7e1">view commit &bull;</a> msm: mpm: Print interrupts which are not monitorable.  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/612aaf84b8850de3b396afb5383f158a20479697">view commit &bull;</a> Revert "Revert "d2: mdm2: Decrease leakage before QSC power-up""  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7f507bb710027286da35af094fd3dcbc74988e4e">view commit &bull;</a> Revert "Revert "msm: mdm2: Decrease leakage before QSC power-up""  
+
 **leanKernel v6.6.2**  (7/2/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c808a436aae88d46fe3c568bbd0d60413c370b7b">view commit &bull;</a> M2: sound: Update usage of clock enable/disable APIs.  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b60a9a217b8bb13b82d09e4e46409a138cb1c69c">view commit &bull;</a> Revert "msm: mdm2: Decrease leakage before QSC power-up"  
