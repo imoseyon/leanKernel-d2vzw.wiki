@@ -9,6 +9,7 @@
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c2cedb99c660115e805aaaf99685a4b89012a7e1">view commit &bull;</a> msm: mpm: Print interrupts which are not monitorable.  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/612aaf84b8850de3b396afb5383f158a20479697">view commit &bull;</a> Revert "Revert "d2: mdm2: Decrease leakage before QSC power-up""  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7f507bb710027286da35af094fd3dcbc74988e4e">view commit &bull;</a> Revert "Revert "msm: mdm2: Decrease leakage before QSC power-up""  
+view commit &bull; Cherry picked latest cm-10.1 code  
 
 **leanKernel v6.6.2**  (7/2/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c808a436aae88d46fe3c568bbd0d60413c370b7b">view commit &bull;</a> M2: sound: Update usage of clock enable/disable APIs.  
