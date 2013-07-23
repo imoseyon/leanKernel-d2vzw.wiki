@@ -1,6 +1,22 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v7.0**  (7/22/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/13aa1c20facc191936efe082fca7d0d9cb1ce8bf">view commit &bull;</a> Linux 3.4.54  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f14d4acc5cc485ada17f8118d20456bdeb93d8f1">view commit &bull;</a> camera: vfe32: clean up and bail early for irq errors  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d8b0fd46a2c2ae8cd4f7c797ae5f73ee3ae7aace">view commit &bull;</a> clock-8960: raise fmax for vcodec_clk  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d83087f7909f92a2d296d12edcc8d2300415ca02">view commit &bull;</a> freezer: define try_to_freeze_nowarn if CONFIG_FREEZER=n  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/49a444b180098eb62f0e40818086388f77b9b4c8">view commit &bull;</a> camera: vfe32: Create synchronous version of VFE reset cmd.  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/41bb07e4bbd6038fa04b648e104ba285d083d3e9">view commit &bull;</a> msm asoc: fix the headphone volume problem  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/75431e0ba52a0052ae524c7b3f2379f42017612b">view commit &bull;</a> ramdisk: updates from cm-10.1  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b582f4a431aa7dfc60e2e2763840dfdcf76d498d">view commit &bull;</a> Linux 3.4.53  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1137b952fb645d451e02f83316b94586bfe38e4c">view commit &bull;</a> Revert "Revert "Revert "ASoC: msm: Support independent left-right channel volume control"""  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5a64643e6201a4ccd2e9f08b8081d977be032dd8">view commit &bull;</a> Revert "msm: msm_bus: Explicitly clear client requests before removal"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5effbdb8f6aa44bad7349528a3a092383a17a5e5">view commit &bull;</a> Makefile: linaro optimization  
+view commit &bull; Switched toolchain to Linaro 2013.06  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.424  
+view commit &bull; Cherry picked latest cm-10.1 code
+
 **leanKernel v6.7**  (7/10/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/70c2a604f4b4e69e8751a26ff230f86c7f5099fc">view commit &bull;</a> ARM: kgdb: ignore breakpoint instructions from user mode  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c7a5be6edc5d65862e46c09b35cdf0fff31ae912">view commit &bull;</a> pn544: eliminate i2c_master_recv log spam  
