@@ -1,6 +1,17 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v7.1**  (7/27/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2345e894f8710e3f05fbaebfcdc7a1e630b75152">view commit &bull;</a> blkpm: avoid sleep when holding queue lock  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/aee864a9aee4c384cc2084a87f89ffdfbbdc7587">view commit &bull;</a> block: implement runtime pm strategy  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9b9c1655aa0add54de0b704636407541c2f190b3">view commit &bull;</a> block: add runtime pm helpers  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1215da6623008b8331597dd0a5444e6d4df68ad9">view commit &bull;</a> mm: pass readahead info down to the i/o scheduler  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8140f98f8ae5707365cdac736bcdc98d14fc19c3">view commit &bull;</a> block: add a flag to identify PM request  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5e0c244815e43056a79828918a90c73602d9330e">view commit &bull;</a> block: row: change hrtimer_cancel to hrtimer_try_to_cancel  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5c3eb479a1897394313f83567b68720f266fb6e1">view commit &bull;</a> block: row-iosched idling triggered by readahead pages  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/74b58ae3cc454f4534141caee33de737ac8478c8">view commit &bull;</a> msm: kgsl: initialize kgsl_sync_timeline_ops properly  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.435  
+
 **leanKernel v7.0**  (7/22/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/13aa1c20facc191936efe082fca7d0d9cb1ce8bf">view commit &bull;</a> Linux 3.4.54  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f14d4acc5cc485ada17f8118d20456bdeb93d8f1">view commit &bull;</a> camera: vfe32: clean up and bail early for irq errors  
