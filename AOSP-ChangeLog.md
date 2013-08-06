@@ -7,6 +7,7 @@
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5b85764cb6cc9c2685c3c7ce650563d3376f7a5f">view commit &bull;</a> Linux 3.4.55  
 view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.457  
 view commit &bull; Merged cm-10.2  
+view commit &bull; Switched toolchain to Linaro 2013.07
 
 **leanKernel v7.1**  (7/27/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2345e894f8710e3f05fbaebfcdc7a1e630b75152">view commit &bull;</a> blkpm: avoid sleep when holding queue lock  
