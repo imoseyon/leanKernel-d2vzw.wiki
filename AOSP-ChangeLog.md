@@ -2,7 +2,7 @@
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
 **leanKernel v7.2**  (8/5/13)  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/71d40f189b4ead30f39655cbdb5a16260abaee5b">view commit &bull;</a> ramdisk: quick hack to accommodate superuser for 4.3
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/71d40f189b4ead30f39655cbdb5a16260abaee5b">view commit &bull;</a> ramdisk: quick hack to accommodate superuser for 4.3  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/129ba51da203d3b15293ae73aa1a2a666c849069">view commit &bull;</a> Linux 3.4.56  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5b85764cb6cc9c2685c3c7ce650563d3376f7a5f">view commit &bull;</a> Linux 3.4.55  
 view commit &bull; Merged AU_LINUX_ANDROID_JB_2.5.04.02.02.040.457  
