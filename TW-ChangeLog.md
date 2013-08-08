@@ -1,6 +1,15 @@
 [download](http://imoseyon.host4droid.com/s3/vzw/) ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
+**leanKernel v3.1**  (8/7/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/cef415009bd085b8d405b87e631b6b0d80ae67e3">view commit &bull;</a> Linux 3.0.89  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b0231bf585e9d327a6842e9c9c64b531a3847ab5">view commit &bull;</a> Linux 3.0.88  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7c5dc12c313c67e1a723394f3bf8ec593c8a77d8">view commit &bull;</a> Linux 3.0.87  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/44b0be5d0e2e5351cefbcdf186c93854e2216469">view commit &bull;</a> Linux 3.0.86  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5b2dbc1f4cc0cad631f787b9a18959571429d3d3">view commit &bull;</a> Linux 3.0.85  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1e515c1d9600da0a75534461311f3aa7ce92f546">view commit &bull;</a> Linux 3.0.84  
+view commit &bull; Upgrade to Linaro toolchain 2013.07
+
 **leanKernel v3.0**  (6/30/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2080053ac31073a0260c76b4e8afec0b84478d81">view commit &bull;</a> leanKernel v3.0  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dcf53f660551cb87284b1a46fef0037fbe1cb26e">view commit &bull;</a> Updated to stock MF1 code  
