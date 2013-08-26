@@ -1,4 +1,4 @@
-[download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
+download: [[vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw)|[att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att)|[spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr)] ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
 **leanKernel v8.0**  (8/25/13)   
