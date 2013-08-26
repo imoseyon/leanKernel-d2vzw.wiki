@@ -1,7 +1,7 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v8.0**  (8/25/13)   
+**[leanKernel v8.0](http://androtransfer.com/get.php?p=imoseyon/d2vzw/lk_s3vzw_aosp_mr2-v8.0.zip)**  (8/25/13)   
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8a5080c88c2fe96e1bbb46c3e5875845a03502a6">view commit &bull;</a> ramdisk: mr2 thermald modified for thermal_max tweak  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/de919ea50a9f0ba0479b311c953a9b68d420ba66">view commit &bull;</a> defconfig: EXPERIMENT: disable lowmemorykiller  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ab64aa8bcd48678ec09d9aec06b0a1d676f9bc9c">view commit &bull;</a> defconfig: enable selinux and stuff  
