@@ -1,6 +1,21 @@
 [download](http://imoseyon.host4droid.com/s3/aosp/) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/732409bfdde916c44dc23b391e33a7c5867ff92f">view commit &bull;</a> leanKernel v8.0  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8a5080c88c2fe96e1bbb46c3e5875845a03502a6">view commit &bull;</a> ramdisk: mr2 thermald modified for thermal_max tweak  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/de919ea50a9f0ba0479b311c953a9b68d420ba66">view commit &bull;</a> defconfig: EXPERIMENT: disable lowmemorykiller  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ab64aa8bcd48678ec09d9aec06b0a1d676f9bc9c">view commit &bull;</a> defconfig: enable selinux and stuff  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/98fb40d82536b1c5bbb5933bb489c6092c5c1bcf">view commit &bull;</a> m2 display: increase max bandwidth to eliminate warnings  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e0fcd15bd881e427a2adc81ed9a20fed1cb255f3">view commit &bull;</a> ramdisk: merge cm-10.2 0821 build  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d1608285c7622c76c1a22a2c96422ad194c571a3">view commit &bull;</a> ramdisk: fix torch sysfs permissions  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/95bef78a60c9c529f4dda02e089a5dd5cc3b283e">view commit &bull;</a> Linux 3.4.58  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9aaea0b06799452dabb8fa24032fa1af3b1525a0">view commit &bull;</a> Linux 3.4.57  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/26f9c2ad9b20743d08fafb6132e59cfbb40cd9c9">view commit &bull;</a> ramdisk: daemonsu support  
+view commit &bull; Merged latest cm-10.2 code  
+
+--- v8.0 and above are for Android 4.3 ---  
+--- v7.2 and below are for Android 4.2 ---
+
 **leanKernel v7.2**  (8/5/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/71d40f189b4ead30f39655cbdb5a16260abaee5b">view commit &bull;</a> ramdisk: quick hack to accommodate superuser for 4.3  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/129ba51da203d3b15293ae73aa1a2a666c849069">view commit &bull;</a> Linux 3.4.56  
