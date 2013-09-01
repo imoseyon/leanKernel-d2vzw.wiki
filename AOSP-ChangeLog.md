@@ -1,6 +1,13 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v8.1**  (9/1/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6484cc62b8c1165b2da645e7d41c717bfcf85376">view commit &bull;</a> Linux 3.4.59  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7b73f6f52d8a1791a61973cdf45e8e9bec8198f6">view commit &bull;</a> kgsl: undo CM-10.2's updates to fix horrible memory leak  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a22d18cd2e74e45fe22114f297ed6c978f55b7ec">view commit &bull;</a> leanKernel v8.0.3  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/44bb379421010c2a4604f91a240bd7cf1b4940d2">view commit &bull;</a> ramdisk: merge in latest ramdisk from cm-10.2  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d6a160ecb040915f674580670a6320f3d3f5c4e6">view commit &bull;</a> ramdisk: re-enable lowmemorykiller but only kill background jobs  
+
 **[leanKernel v8.0](http://androtransfer.com/get.php?p=imoseyon/d2vzw/lk_s3vzw_aosp_mr2-v8.0.zip)**  (8/25/13)   
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8a5080c88c2fe96e1bbb46c3e5875845a03502a6">view commit &bull;</a> ramdisk: mr2 thermald modified for thermal_max tweak  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/de919ea50a9f0ba0479b311c953a9b68d420ba66">view commit &bull;</a> defconfig: EXPERIMENT: disable lowmemorykiller  
