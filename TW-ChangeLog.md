@@ -1,5 +1,15 @@
-[download](http://imoseyon.host4droid.com/s3/vzw/) ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
+[download](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/) ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
+
+**[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.zip)**  (9/10/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/654916be664d788c85b62f23a3146af50483209c">view commit &bull;</a> ramdisk: lkflash: change file host location  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e7af75d3c2ff92a810ec710dce07705e23648378">view commit &bull;</a> exfat: add samsung's driver v1.2.4  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c69b0c135299f5f78c1d15401829d9ac1631052b">view commit &bull;</a> Linux 3.0.95  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/75e97ff98d6a84f6ba5b85c7ed016f50ce3764ef">view commit &bull;</a> Linux 3.0.94  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dcefd0d5323cc6da060c546a4b6b6df843714ef2">view commit &bull;</a> Linux 3.0.93  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e2b48142eb01f815984d3f053ac05f49a3910973">view commit &bull;</a> Linux 3.0.92  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6793138eabcd4871c25929377f57049c4437572c">view commit &bull;</a> Linux 3.0.91  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6a6afa4c0b838017bc78a23824144c43fc0988f1">view commit &bull;</a> Linux 3.0.90  
 
 **leanKernel v3.1**  (8/7/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/cef415009bd085b8d405b87e631b6b0d80ae67e3">view commit &bull;</a> Linux 3.0.89  
