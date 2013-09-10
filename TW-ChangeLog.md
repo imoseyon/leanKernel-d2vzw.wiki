@@ -1,4 +1,4 @@
-[download stable](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/), [exp](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/exp/)  ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
+[download stable](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/) / [exp](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/exp/) / ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
 **[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.zip)**  (9/10/13)  
