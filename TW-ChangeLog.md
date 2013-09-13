@@ -1,6 +1,10 @@
 [download stable](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/) / [exp](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/exp/) / ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
+**[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.1.zip)**  (9/12/13)
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a1bf84089efe9b165cbca21786133f57fc7c8b86">view commit &bull;</a> ramdisk: lkflash: support exp builds  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b79c5bc9a00e49a3bf2256446744cdc649568c97">view commit &bull;</a> exfat: make module load  
+
 **[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.zip)**  (9/10/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/654916be664d788c85b62f23a3146af50483209c">view commit &bull;</a> ramdisk: lkflash: change file host location  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e7af75d3c2ff92a810ec710dce07705e23648378">view commit &bull;</a> exfat: add samsung's driver v1.2.4  
