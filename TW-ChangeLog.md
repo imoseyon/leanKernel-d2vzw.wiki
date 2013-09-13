@@ -1,7 +1,7 @@
 [download stable](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/) / [exp](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/exp/) / ([mirror](http://goo.im/devs/imoseyon/d2/tw-jb))  
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
-**[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.1.zip)**  (9/12/13)
+**[leanKernel v3.2](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb-v3.2.1.zip)**  (9/12/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a1bf84089efe9b165cbca21786133f57fc7c8b86">view commit &bull;</a> ramdisk: lkflash: support exp builds  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b79c5bc9a00e49a3bf2256446744cdc649568c97">view commit &bull;</a> exfat: make module load  
 
