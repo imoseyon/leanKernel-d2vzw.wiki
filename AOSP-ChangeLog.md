@@ -3,6 +3,7 @@ download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), 
 
 **leanKernel v8.2**  (9/21/13)  
 view commit &bull; Switched toolchain to Linaro 2013.08  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/db245435e4678181e7f2c7459bedc1dcb067af54">view commit &bull;</a> Linux 3.4.60  
 view commit &bull; Merged AU_LINUX_ANDROID_JB_2.6.04.03.00.109.053 from CodeAurora  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3ba5058c8699f0bd72ecb113406a2ef580e46be8">view commit &bull;</a> ramdisk: lkflash: change filehost location  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d02043c8efdd867a7d9274fc016501e39ef7c5af">view commit &bull;</a> ramdisk: merge latest cm-10.2 ramdisk  
