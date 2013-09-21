@@ -1,6 +1,14 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v8.2**  (9/21/13)  
+view commit &bull; Switched toolchain to Linaro 2013.08  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.6.04.03.00.109.053 from CodeAurora  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3ba5058c8699f0bd72ecb113406a2ef580e46be8">view commit &bull;</a> ramdisk: lkflash: change filehost location  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d02043c8efdd867a7d9274fc016501e39ef7c5af">view commit &bull;</a> ramdisk: merge latest cm-10.2 ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/54effc94be3c9efe50e75a422fae5456838bd6dd">view commit &bull;</a> Revert "kgsl: undo CM-10.2's updates to fix horrible memory leak"  
+view commit &bull; Cherry-picked latest cm-10.2 code  
+
 **leanKernel v8.1**  (9/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6484cc62b8c1165b2da645e7d41c717bfcf85376">view commit &bull;</a> Linux 3.4.59  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7b73f6f52d8a1791a61973cdf45e8e9bec8198f6">view commit &bull;</a> kgsl: undo CM-10.2's updates to fix horrible memory leak  
