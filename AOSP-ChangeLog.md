@@ -1,11 +1,9 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v8.3**  (9/26/13)
+**leanKernel v8.3**  (9/26/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d616829dc0cd5305947d5ab4fdf23b02f9702d90">view commit &bull;</a> ramdisk: run "loadexfat" (without quotes) to load exfat modules  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9e3c2370222ead94daa17b49a5ce6cc23a79129f">view commit &bull;</a> exfat: make module load  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/49ef63e00f91557bf42866ac87c475a718609fc2">view commit &bull;</a> exfat: add samsung's driver v1.2.4  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7465137718ce01d26bd6ce30e8531f38e8a5c223">view commit &bull;</a> ARM: 7670/1: fix the memset fix  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5400c717236c5239e7a641b5063229a0fc46c2e3">view commit &bull;</a> ARM: 7668/1: fix memset-related crashes caused by recent GCC (4.7.2) optimizations  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/76b5989fdcf0fdc8144b095a28f32f9c2c0dece0">view commit &bull;</a> msm: vidc: free the recon buffers in cleanup function  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/891d7143d84f01348232f9e58061c68efc98272c">view commit &bull;</a> msm: wfd: Flush encoder after stopping VSG  
@@ -16,6 +14,9 @@ download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), 
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b20b62052a9f3c8f52ee5a0b18b41dae314be030">view commit &bull;</a> mm: add a field to store names for private anonymous memory  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3d29ecb46332a2acfa0348df9fd4194a04968782">view commit &bull;</a> memcg: add memory.pressure_level events  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6b33a3e3dfb2cbf1e6596a9b4ee5f6e84651e404">view commit &bull;</a> cpufreq: interactive: fix show_target_loads and show_above_hispeed_delay  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ebd0a9369c5df3da391229b1144beb8c075a2769">view commit &bull;</a> Linux 3.4.62  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/518128e932bb181d148ba8652c8a3c4a9de997a6">view commit &bull;</a> Linux 3.4.61  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/81fa3463eb5178130b9556ff6f493bf5aa36f1db">view commit &bull;</a> defconfig: disable OABI compat - thx CM  
 
 **leanKernel v8.2**  (9/21/13)  
 view commit &bull; Switched toolchain to Linaro 2013.08  
