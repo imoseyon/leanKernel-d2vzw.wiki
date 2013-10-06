@@ -5,7 +5,7 @@ download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), 
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/35d3e5737b919c1415888cd22a067d0434cf3c12">view commit &bull;</a> Linux 3.4.64  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8fb2fbc66cea4684f93eaa360fea36fddd7754d6">view commit &bull;</a> Linux 3.4.63  
 view commit &bull; Switched toolchain to Linaro 2013.09   
-view commit &bull; Merged AU_LINUX_ANDROID_JB_2.6.04.03.00.109.080 from CodeAurora  
+view commit &bull; Merged AU_LINUX_ANDROID_JB_2.6.04.03.00.109.082 from CodeAurora  
 view commit &bull; Cherry-picked some of latest cm-10.2 kernel  
 view commit &bull; Cherry-picked some of latest android-3.4 kernel  
 
