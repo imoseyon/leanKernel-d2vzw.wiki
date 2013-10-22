@@ -1,6 +1,13 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v8.4.3**  (10/21/13)
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3b50347a6043bd90754651817c7d3d1add5f2c50">view commit &bull;</a> Linux 3.4.66  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a44efe8b11eecbbf52fdd0fc407d787c3a9e313c">view commit &bull;</a> Revert "Revert "msm: rotator: Add support to YCBYCR rotator format""  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/bfae34cec03ee4acead054a231653836979b49fc">view commit &bull;</a> Revert "Revert "msm_fb: display: Add support to YCBYCR MDP format""  
+view commit &bull; Merged more code from CodeAurora  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/34f6313cd887b46c2f0490a8a82c985fd8f736aa">view commit &bull;</a> Linux 3.4.65  
+
 **leanKernel v8.4**  (10/5/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/35d3e5737b919c1415888cd22a067d0434cf3c12">view commit &bull;</a> Linux 3.4.64  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8fb2fbc66cea4684f93eaa360fea36fddd7754d6">view commit &bull;</a> Linux 3.4.63  
