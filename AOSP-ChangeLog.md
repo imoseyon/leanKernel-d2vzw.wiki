@@ -1,7 +1,7 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v8.4.4**  (10/24/13) 
+**leanKernel v8.4.4**  (10/24/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fcb03e0e58b1c6c3d23512c78955d3bbb9382872">view commit &bull;</a> Linux 3.4.67  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/43e6eb3ed04c7f749704a8341f54d57f6ad5b247">view commit &bull;</a> ramdisk: latest CM changes including new bootclasspath  
 
