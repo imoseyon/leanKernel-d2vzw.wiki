@@ -1,6 +1,10 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v8.4.4**  (10/24/13) 
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fcb03e0e58b1c6c3d23512c78955d3bbb9382872">view commit &bull;</a> Linux 3.4.67  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/43e6eb3ed04c7f749704a8341f54d57f6ad5b247">view commit &bull;</a> ramdisk: latest CM changes including new bootclasspath  
+
 **leanKernel v8.4.3**  (10/21/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3b50347a6043bd90754651817c7d3d1add5f2c50">view commit &bull;</a> Linux 3.4.66  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a44efe8b11eecbbf52fdd0fc407d787c3a9e313c">view commit &bull;</a> Revert "Revert "msm: rotator: Add support to YCBYCR rotator format""  
