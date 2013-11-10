@@ -2,8 +2,8 @@ download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), 
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
 **leanKernel v8.4.4**  (11/9/13)  
-view commit &bull; Upgraded toolchain to Linaro 2013.10 
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ea977217f2f552de67c0b15b0f24fe15237bb61a">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-10.2' into lk-cm-mr2-next  
+view commit &bull; Upgraded toolchain to Linaro 2013.10  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ea977217f2f552de67c0b15b0f24fe15237bb61a">view commit &bull;</a> Merge CM-10.2    
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3c2ee1c56ab12b41476fbe7d44ac5f8a3639f7ad">view commit &bull;</a> cpufreq: interactive: Move definition of cpufreq_gov_interactive downwards  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/bc411b059ca8ab7833ad008b8e2aa3008566adc2">view commit &bull;</a> cpufreq: interactive: Remove unnecessary cpu_online() check  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/daed594d6da7f1a1d7603a6bee571cec2239f334">view commit &bull;</a> Linux 3.4.68  
