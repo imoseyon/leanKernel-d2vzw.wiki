@@ -1,7 +1,7 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v8.4.4**  (11/9/13)  
+**leanKernel v8.5**  (11/9/13)  
 view commit &bull; Upgraded toolchain to Linaro 2013.10  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ea977217f2f552de67c0b15b0f24fe15237bb61a">view commit &bull;</a> Merge CM-10.2    
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3c2ee1c56ab12b41476fbe7d44ac5f8a3639f7ad">view commit &bull;</a> cpufreq: interactive: Move definition of cpufreq_gov_interactive downwards  
