@@ -1,6 +1,13 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v8.6**  (11/17/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/647c930adaef548cef95b37cc47088ee9bec0b72">view commit &bull;</a> sync: Fix a race condition between release_obj and print_obj  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dd829e327215e10d9853f3509d35ff38454cd0d5">view commit &bull;</a> Linux 3.4.69  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/42f10cc4990bb3bea0a01222bc6263a38af32627">view commit &bull;</a> sched: cpu_power: enable ARCH_POWER  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/95c805ba4ceaf744f2145bbc8229e50ed2528f6c">view commit &bull;</a> ARM: 7463/1: topology: Update cpu_power according to DT information  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7a9b581eb5683a0df7d029bd511a6258235a5df0">view commit &bull;</a> ARM: 7462/1: topology: factorize the update of sibling masks  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/75cd1e4c0d85de0b20f0adf8472632f6440d8d28">view commit &bull;</a> ARM: 7461/1: topology: Add arch_scale_freq_power function  
 **leanKernel v8.5**  (11/9/13)  
 view commit &bull; Upgraded toolchain to Linaro 2013.10  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ea977217f2f552de67c0b15b0f24fe15237bb61a">view commit &bull;</a> Merge CM-10.2    
