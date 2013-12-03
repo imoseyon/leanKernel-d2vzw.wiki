@@ -1,6 +1,11 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v9.0**  (12/1/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/feb8feb247ee3a1dc29414f43e74dccd8e57088e">view commit &bull;</a> ramdisk: merged unofficial cm-11.0 ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4c60909978c63d194709b33199bc0bf908c9444f">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/38eaed370e78b3ddb4d7b348faf87590654a10eb">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v8.6**  (11/17/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/647c930adaef548cef95b37cc47088ee9bec0b72">view commit &bull;</a> sync: Fix a race condition between release_obj and print_obj  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dd829e327215e10d9853f3509d35ff38454cd0d5">view commit &bull;</a> Linux 3.4.69  
