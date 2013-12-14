@@ -1,6 +1,21 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+*leanKernel v9.1**  (12/14/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/53b800cebc431054dfb21190f7b9bda38f1ec8ee">view commit &bull;</a> Linux v3.4.74  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/200de1756a3a9f05243297a99d32f2344a1e21b7">view commit &bull;</a> mm, vmalloc: remove useless variable in vmap_block  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a918ebc80c8d6754a87211939463634631a8e3ac">view commit &bull;</a> mm, vmalloc: use well-defined find_last_bit() func  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6537140532b0f50f38fa5d08216c4a9c8119bf31">view commit &bull;</a> readahead: make context readahead more conservative  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6be241c707558c435d38cd1fdab611f181ac43ec">view commit &bull;</a> sched: Fix clear NOHZ_BALANCE_KICK  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/58195eddf2b8fc92d00c5b867fe3a55357d2034e">view commit &bull;</a> writeback: fix race that cause writeback hung  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d7869ff76edf4d7c3d733bcedb70947014ecc101">view commit &bull;</a> writeback: fix occasional slow sync(1)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4f253a9d48a021e76fba1cb5fd6d2b729617359c">view commit &bull;</a> writeback: Do not sort b_io list only because of block device inode  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/01c1c2d30a54cb3ad0b310278e428b5a5fe0ab3c">view commit &bull;</a> sync: don't block the flusher thread waiting on IO  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/72cd79d67dbb045cbdcee21d64e4c7953075c458">view commit &bull;</a> writeback: remove unused bdi_pending_list  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/028999031be5bf9c46fd5ca0054bd2aaee021b36">view commit &bull;</a> bdi: allow block devices to say that they require stable page writes  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f060bf26972bac66b9d398c1f771431c042f247d">view commit &bull;</a> writeback: put unused inodes to LRU after writeback completion  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5f0c3cf2bf4ee4c33fe3ff83927cac9f205cddab">view commit &bull;</a> Merge remote-tracking branch 'cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v9.0**  (12/1/13) **KITKAT**  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/feb8feb247ee3a1dc29414f43e74dccd8e57088e">view commit &bull;</a> ramdisk: merged unofficial cm-11.0 ramdisk  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4c60909978c63d194709b33199bc0bf908c9444f">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size  
