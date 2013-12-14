@@ -1,7 +1,7 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-*leanKernel v9.1**  (12/14/13)  
+**leanKernel v9.1**  (12/14/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/53b800cebc431054dfb21190f7b9bda38f1ec8ee">view commit &bull;</a> Linux v3.4.74  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/200de1756a3a9f05243297a99d32f2344a1e21b7">view commit &bull;</a> mm, vmalloc: remove useless variable in vmap_block  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/a918ebc80c8d6754a87211939463634631a8e3ac">view commit &bull;</a> mm, vmalloc: use well-defined find_last_bit() func  
