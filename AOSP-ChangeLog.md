@@ -1,6 +1,16 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v9.2**  (1/12/13)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8e2a8bbd987b41d0762a026052e74bf744b45fe0">view commit &bull;</a> ramdisk: merged latest cm-11 ramdisk  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/681872b0a0939df42ec244f7ace41cb5e181ba5e">view commit &bull;</a> cpufreq: make thermald play nicely with OC  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/da575f62ceed3f7df10d1ed39b528045702ff609">view commit &bull;</a> cpufreq: revert previous thermald hack  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/48972051a0dd5dea8e09b5da999338f95c737460">view commit &bull;</a> gpu: fix wrong nominal frequency introduced by the 480mhz slot  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ac8cd32bb8c2ea55a7ac895eeb66325b51b2adc5">view commit &bull;</a> Linux 3.4.76  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5bda276082b736f4b405bbb8a3fefd778b486210">view commit &bull;</a> Linux 3.4.75  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/0a80a35a0080986b44d37ec0c9485130b5bf4234">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+view commit &bull; Upgraded toolchain to Linaro 2013.12   
+
 **leanKernel v9.1**  (12/14/13)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/53b800cebc431054dfb21190f7b9bda38f1ec8ee">view commit &bull;</a> Linux v3.4.74  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/200de1756a3a9f05243297a99d32f2344a1e21b7">view commit &bull;</a> mm, vmalloc: remove useless variable in vmap_block  
