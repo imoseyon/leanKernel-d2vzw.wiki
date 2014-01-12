@@ -1,7 +1,7 @@
 download: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
-**leanKernel v9.2**  (1/12/13)  
+**leanKernel v9.2**  (1/12/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8e2a8bbd987b41d0762a026052e74bf744b45fe0">view commit &bull;</a> ramdisk: merged latest cm-11 ramdisk  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/681872b0a0939df42ec244f7ace41cb5e181ba5e">view commit &bull;</a> cpufreq: make thermald play nicely with OC  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/da575f62ceed3f7df10d1ed39b528045702ff609">view commit &bull;</a> cpufreq: revert previous thermald hack  
