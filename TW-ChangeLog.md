@@ -2,22 +2,22 @@
 [old changelog](http://revision.io/leanKernel-galaxys3-tw)
 
 **[leanKernel v4.0](http://androtransfer.com/get.php?p=imoseyon/d2vzw_tw/lk_s3vzw_tw_jb43-v4.0.zip)** (ML1 Android 4.3 only, 1/11/14)  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8708eeb7e2dd3c0a6efd604a044ca7cb79aeacb9">view commit &bull;</a> ramdisk: set default gpu max to 400mhz at boot
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/782ac025fb7da077219e19365f4b524524b3aedc">view commit &bull;</a> gpu: add 480mhz slot
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3d39e19dba3bb07421cc7ec42368c01eb2f4fad1">view commit &bull;</a> acpuclock: add 192Mhz slot
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/822f89228922d6c7f8efe375875fba488fb04f33">view commit &bull;</a> lk.ramdisk: keep 384mhz as default low
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fd23f854aa45703a43a04b2ccd6897ea65c26d35">view commit &bull;</a> cpufreq: make thermald play nicely with OC
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/55a6e4bbbb9b85a2ab52bd723d74de211240c8fc">view commit &bull;</a> ramdisk: more tweaks including securestorage disable
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/41ca6439c8742ce9016517260bd0485d4a8bbe8f">view commit &bull;</a> cpufreq: force cpuN policy to match cpu0 when changing freq or gov
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/943ee330eec01f1c0ee540cdd8b9f9c646ea5e11">view commit &bull;</a> acpuclock: OC to 1.9ghz
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7a4338958b33a9320844c733c794157f107fdd20">view commit &bull;</a> defconfig: sync with ML1 kernel config
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9416eea5dc60c5e14dcccecf8b4ad61d0d3fb7f3">view commit &bull;</a> defconfig: various updates including SELINUX
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1f8dd06a83acce2390b3e495ada61dccd1c773c8">view commit &bull;</a> Linux 3.0.101
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dc8fa01c027e1f2443608f02c8977ee2bea29aa2">view commit &bull;</a> Linux 3.0.100
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4b9d31b8ae3f59a475eef8786a50c338eb490644">view commit &bull;</a> Linux 3.0.99
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9751c12d7d779b2d4c2a28842c509293f8386dfa">view commit &bull;</a> Linux 3.0.98
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/cfa3cf3436b77497bcb63eebd1e7a1740cc34759">view commit &bull;</a> Linux 3.0.97
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/550cf3844693acaa4f810e9508fecc1aa5963bbf">view commit &bull;</a> Linux 3.0.96
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8708eeb7e2dd3c0a6efd604a044ca7cb79aeacb9">view commit &bull;</a> ramdisk: set default gpu max to 400mhz at boot  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/782ac025fb7da077219e19365f4b524524b3aedc">view commit &bull;</a> gpu: add 480mhz slot  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/3d39e19dba3bb07421cc7ec42368c01eb2f4fad1">view commit &bull;</a> acpuclock: add 192Mhz slot  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/822f89228922d6c7f8efe375875fba488fb04f33">view commit &bull;</a> lk.ramdisk: keep 384mhz as default low  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/fd23f854aa45703a43a04b2ccd6897ea65c26d35">view commit &bull;</a> cpufreq: make thermald play nicely with OC  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/55a6e4bbbb9b85a2ab52bd723d74de211240c8fc">view commit &bull;</a> ramdisk: more tweaks including securestorage disable  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/41ca6439c8742ce9016517260bd0485d4a8bbe8f">view commit &bull;</a> cpufreq: force cpuN policy to match cpu0 when changing freq or gov  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/943ee330eec01f1c0ee540cdd8b9f9c646ea5e11">view commit &bull;</a> acpuclock: OC to 1.9ghz  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7a4338958b33a9320844c733c794157f107fdd20">view commit &bull;</a> defconfig: sync with ML1 kernel config  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9416eea5dc60c5e14dcccecf8b4ad61d0d3fb7f3">view commit &bull;</a> defconfig: various updates including SELINUX  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1f8dd06a83acce2390b3e495ada61dccd1c773c8">view commit &bull;</a> Linux 3.0.101  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/dc8fa01c027e1f2443608f02c8977ee2bea29aa2">view commit &bull;</a> Linux 3.0.100  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4b9d31b8ae3f59a475eef8786a50c338eb490644">view commit &bull;</a> Linux 3.0.99  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9751c12d7d779b2d4c2a28842c509293f8386dfa">view commit &bull;</a> Linux 3.0.98  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/cfa3cf3436b77497bcb63eebd1e7a1740cc34759">view commit &bull;</a> Linux 3.0.97  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/550cf3844693acaa4f810e9508fecc1aa5963bbf">view commit &bull;</a> Linux 3.0.96  
 view commit &bull; Upgrade to Linaro toolchain 2013.12  
 view commit &bull; Merge in ML1 source  
 ***
