@@ -3,9 +3,9 @@ download - old: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
 **leanKernel v9.3**  (1/21/14)  
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/743da0b1133398439f628411cba707b47518e5e3">view commit &bull;</a> ramdisk: remove lkflash for now
-<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/43e8e8f14a7f90373236ac07e325fa5499febfa9">view commit &bull;</a> defconfig: match cm's configs
-view commit &bull; ARM: kernel: enable LoUIS
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/743da0b1133398439f628411cba707b47518e5e3">view commit &bull;</a> ramdisk: remove lkflash for now  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/43e8e8f14a7f90373236ac07e325fa5499febfa9">view commit &bull;</a> defconfig: match cm's configs  
+view commit &bull; ARM: kernel: enable LoUIS  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1a97d3258ccb22a05f122f5b42b803b2a3748c7e">view commit &bull;</a> block: Reserve only one queue tag for sync IO if only 3 tags are available  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/98d105b44ac214146f7930602d5f4c8a147969a4">view commit &bull;</a> Merge remote-tracking branch 'cm-11.0' into lk-cm-kitkat  
 
