@@ -2,6 +2,11 @@ download: [stable](http://androtransfer.com/?developer=imoseyon&folder=d2), [exp
 download - old: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v9.4**  (2/9/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7dad5d825c4302c052571b7cd90cd3478532cfca">view commit &bull;</a> Linux 3.4.78  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4223967aa4878214013b158330bbc3fe79d8b1c8">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+view commit &bull; Upgraded toolchain to Linaro 2014.01   
+
 **leanKernel v9.3**  (1/21/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/743da0b1133398439f628411cba707b47518e5e3">view commit &bull;</a> ramdisk: remove lkflash for now  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/43e8e8f14a7f90373236ac07e325fa5499febfa9">view commit &bull;</a> defconfig: match cm's configs  
