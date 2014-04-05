@@ -2,6 +2,11 @@ download: [stable](http://androtransfer.com/?developer=imoseyon&folder=d2), [exp
 download - old: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
+**leanKernel v9.6** (4/5/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/17cce0831b4f19f6908a65a8afb04c47a52825c5">view commit &bull;</a> ramdisk: merged latest CM  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7dc06efc1568d7638b556263f4989738f3410811">view commit &bull;</a> Linux 3.4.86  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/29551151ab318df7130a65ca71bc3662bd76dc0b">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v9.5.1** (3/11/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d1d670839154a094dbf09fed7ed346eac356ceac">view commit &bull;</a> ramdisk: updated to latest CM ramdisk  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/9e7b5617da35d43140e6ea1f1b285b3e11a91d1e">view commit &bull;</a> leanKernel v9.5  
