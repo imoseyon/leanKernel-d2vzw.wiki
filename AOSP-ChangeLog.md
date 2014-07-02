@@ -1,4 +1,4 @@
-download: [stable](http://1drv.ms/1pK10rB), [exp](http://androtransfer.com/?developer=imoseyon&folder=d2/exp)  
+download: [stable/exp](http://1drv.ms/1pK10rB)  
 download - old: [vzw/usc](http://androtransfer.com/?developer=imoseyon&folder=d2vzw), [att/tmo](http://androtransfer.com/?developer=imoseyon&folder=d2att), [spr](http://androtransfer.com/?developer=imoseyon&folder=d2spr) ([mirror](http://goo.im/devs/imoseyon))  
 [old changelog](http://revision.io/embeds/leanKernel-galaxys3-aosp)
 
