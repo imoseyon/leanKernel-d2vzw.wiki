@@ -1,5 +1,9 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
+**leanKernel v9.9** (8/6/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/1eb78544cf3ca0fa0b6a24c98108452b0b248445">view commit &bull;</a> ramdisk: merge latest from CM 11  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/71a9243f47935c1c921d1f69d04929845dc3e12e">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v9.8** (7/3/14)  
 view commit &bull; upgrade toolchain to gcc 4.9.1 (Linaro 14.06)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/7bc0f47325bd23d4231ece71b0229872114bf85e">view commit &bull;</a> defconfig updates (also enable F2FS)  
