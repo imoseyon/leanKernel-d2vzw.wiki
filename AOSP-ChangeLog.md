@@ -1,6 +1,7 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
 **leanKernel v9.10** (8/12/14)  
+view commit &bull; upgrade toolchain to Linaro 14.07   
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f4d3089ece574a8484ca5daa91d796093217991e">view commit &bull;</a> ramdisk: lkconfig: change to system mount from busybox mount  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/c3c710a488ab303e83d29f01a269ff0f31f5a7c7">view commit &bull;</a> ramdisk: lkconfig: disable panel color control for now  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/e195083190d7fd191ca8132f898094445e46b497">view commit &bull;</a> ramdisk: merged latest from cm  
