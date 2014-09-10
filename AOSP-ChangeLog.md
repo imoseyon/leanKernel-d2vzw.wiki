@@ -1,5 +1,9 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
+**leanKernel v9.13** (9/10/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/b9df837d99dd8bdae7307788ed38722e0bfc8508">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/8c67f79828802251668a6540af90b95e8aca5c92">view commit &bull;</a> ramdisk: update to CM 0906  
+
 **leanKernel v9.12** (9/2/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/33cbf71bfe7224333f7b6a988e6e6966482555f2">view commit &bull;</a> ramdisk: merge 0902 CM  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/6e7e4139ff9967ba66a3ce8847968f04437f0c00">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
