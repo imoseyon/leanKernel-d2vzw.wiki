@@ -1,6 +1,6 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
-**leanKernel v9.13** (9/23/14)  
+**leanKernel v9.14** (9/23/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/92842ac5a9b5845843fef736b170381b96d95861">view commit &bull;</a> ramdisk: updated to CM 0923  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f00ac2c4a3e1603df221c9d1ce362a3bcc4767f4">view commit &bull;</a> net: wireless: bcmdhd: Reduce scan dwell time to reduce power  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2649048cd78fad036b2a9be40b320c6410aea4c5">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
