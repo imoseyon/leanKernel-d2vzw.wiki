@@ -1,5 +1,8 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
+**leanKernel v9.16** (11/7/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/22ad5f80d7f4fbd15b325bca4cf7d882edae8d3e">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v9.15** (9/30/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/237a6e3eaa963150be5c22bca5f85b0e2356b936">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
 
