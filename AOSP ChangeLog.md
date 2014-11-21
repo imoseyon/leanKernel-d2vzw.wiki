@@ -1,6 +1,12 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
 **leanKernel v9.16** (11/7/14)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/d29b37765d770d5090f75377b7645b8ab74d6b61">view commit &bull;</a> f2fs: updated to "call flush_dcache_page when the page was updated"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/f6d1256d162621976dc5e9107e74c2bb4bf9bf78">view commit &bull;</a> mmc: core: Expose use_spi_crc module parameter in sysfs  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/773a1cf67a5c04d7379e253c0fc8561795c0127f">view commit &bull;</a> ramdisk: add f2fs compatibility (cache and data only)  
+view commit &bull; Updated toolchain to Christopher83 Linaro 2014.10  
+
+**leanKernel v9.16** (11/7/14)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/22ad5f80d7f4fbd15b325bca4cf7d882edae8d3e">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
 
 **leanKernel v9.15** (9/30/14)  
