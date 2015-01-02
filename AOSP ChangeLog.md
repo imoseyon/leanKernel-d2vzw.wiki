@@ -1,6 +1,6 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
-**leanKernel v9.18** (1/2/14)  
+**leanKernel v9.18** (1/2/15)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/957d6c366d82410ddbfd48109ba30be863f1a10b">view commit &bull;</a> Makefile: gcc compile optimizations  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2f02df71589c2c73def4062c3ae5f1c1f13d5fb2">view commit &bull;</a> binfmt_elf: use e/frandom - do not deplete entropy  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/4616d6cca5c60cc01c41d2ecee10b6349fb0b758">view commit &bull;</a> fs: ext4: use e/frandom, do not deplete entropy  
