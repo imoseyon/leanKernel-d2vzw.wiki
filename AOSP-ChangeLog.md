@@ -1,5 +1,10 @@
 download: [stable/exp](http://1drv.ms/1pK10rB)  
 
+**leanKernel v9.19** (2/19/15)  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/5ee96ecc2ec3e935f5e65af69b9464f5e81792bc">view commit &bull;</a> f2fs: updated to "support fs shutdown"  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/ef0ef659d2dd7cba8e4ba97082921a7b8621d2cc">view commit &bull;</a> Linux 3.4.106  
+<a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/0473e63fa5a28b92c72642bcf4c7d19154b8f4b7">view commit &bull;</a> Merge remote-tracking branch 'cm_d2/cm-11.0' into lk-cm-kitkat  
+
 **leanKernel v9.18** (1/2/15)  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/957d6c366d82410ddbfd48109ba30be863f1a10b">view commit &bull;</a> Makefile: gcc compile optimizations  
 <a href="http://github.com/imoseyon/leanKernel-d2vzw/commit/2f02df71589c2c73def4062c3ae5f1c1f13d5fb2">view commit &bull;</a> binfmt_elf: use e/frandom - do not deplete entropy  
